@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-stepplan-credits
+      name: dsh-stepplan-credits
+      config: {}
