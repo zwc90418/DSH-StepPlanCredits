@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "observed_at_ms": 1796414775918,
+  "scope": "personal_account",
+  "plan": {
+    "state": "known",
+    "family": "token",
+    "name": "Token-Pro-月付-官方原价",
+    "subscription": {
+      "expires_at_ms": 1799002818000
+    }
+  },
+  "quota": {
+    "state": "known",
+    "allowed": true,
+    "reason": null,
+    "windows": [],
+    "credit_buckets": [
+      {
+        "type": "subscription",
+        "total": "8000000000",
+        "remaining": "7973602906",
+        "used_percent": 0.329963675,
+        "resets_at_ms": null,
+        "expires_at_ms": 1799002818000
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Step Plan Credits",
+    "description": "Read-only Step Plan credits, quota progress, expiry, and Beijing peak/off-peak status in the sidebar. The Host polls the official API; the browser never receives your API key."
+  }
+}

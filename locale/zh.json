@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Step Plan Credits",
+    "description": "在侧边栏下方只读展示阶跃星辰 Step Plan 套餐余量、额度进度、到期时间和北京时间峰谷扣减状态。由宿主定时请求官方接口，浏览器不会接触 API Key。"
+  }
+}
